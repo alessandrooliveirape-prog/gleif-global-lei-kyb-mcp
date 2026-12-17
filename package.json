@@ -1,0 +1,15 @@
+{
+  "name": "gleif-global-lei-kyb-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Extract verified Global Legal Entity Identifier (LEI) KYB/KYC records from the official GLEIF REST API v1 (MCP-ready).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "author": "b2bdataforge",
+  "license": "ISC"
+}

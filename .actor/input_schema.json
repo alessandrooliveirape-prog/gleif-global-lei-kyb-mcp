@@ -1,0 +1,50 @@
+{
+  "title": "GLEIF Global Legal Entity (KYB) Input",
+  "description": "Query the official GLEIF LEI REST API v1 for verified global legal entities, jurisdictions, and registration statuses.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Entity Name / Full-Text Search (Optional)",
+      "type": "string",
+      "description": "Optional full-text query matching legal entity name or LEI (e.g., 'Apple', 'Goldman Sachs', 'Stripe').",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "country": {
+      "title": "Legal Country Code (ISO 2-Letter, Optional)",
+      "type": "string",
+      "description": "Optional 2-letter ISO country code for legal address (e.g., US, GB, DE, SG, BR). Defaults to 'US'.",
+      "editor": "textfield",
+      "default": "US",
+      "prefill": "US"
+    },
+    "entityStatus": {
+      "title": "Entity Status",
+      "type": "string",
+      "description": "Filter by active or inactive legal entity status.",
+      "editor": "select",
+      "default": "ACTIVE",
+      "enum": ["ACTIVE", "INACTIVE", "ALL"],
+      "enumTitles": ["Active Entities Only", "Inactive Entities Only", "All Entities"]
+    },
+    "registrationStatus": {
+      "title": "LEI Registration Status",
+      "type": "string",
+      "description": "Optional LEI registration status filter.",
+      "editor": "select",
+      "default": "ALL",
+      "enum": ["ALL", "ISSUED", "LAPSED", "RETIRED"],
+      "enumTitles": ["All Registration Statuses", "Issued (Current)", "Lapsed", "Retired"]
+    },
+    "maxItems": {
+      "title": "Max Legal Entities to Extract",
+      "type": "integer",
+      "description": "Maximum number of LEI records to return (default 50, max 5000).",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  },
+  "required": []
+}

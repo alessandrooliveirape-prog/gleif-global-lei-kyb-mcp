@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GLEIF Global Legal Entity (KYB) Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "GLEIF Legal Entity Records",
+      "description": "Dataset items containing verified Legal Entity Identifiers (LEI), jurisdictions, statuses, and HQ addresses.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

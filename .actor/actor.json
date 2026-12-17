@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "gleif-global-lei-kyb-mcp",
+  "title": "GLEIF Global Legal Entity & Corporate Hierarchy (KYB)",
+  "description": "Extract official Legal Entity Identifier (LEI) records from the Global Legal Entity Identifier Foundation (GLEIF) REST API v1 — legal names, registration status, jurisdictions, HQ addresses, validation authorities, and renewal dates. Fast, keyless, zero-proxy, and MCP-ready for KYB/KYC compliance.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "./Dockerfile"
+}

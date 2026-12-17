@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "lei": { "type": "string" },
+      "legalName": { "type": "string" },
+      "entityStatus": { "type": "string" },
+      "registrationStatus": { "type": "string" },
+      "jurisdiction": { "type": "string" },
+      "country": { "type": "string" },
+      "city": { "type": "string" },
+      "lastUpdateDate": { "type": "string" },
+      "gleifUrl": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "GLEIF Legal Entities Overview",
+      "transformation": {
+        "fields": ["lei", "legalName", "entityStatus", "registrationStatus", "jurisdiction", "country", "city", "lastUpdateDate", "gleifUrl"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "lei": { "label": "LEI Code", "format": "text" },
+          "legalName": { "label": "Legal Name", "format": "text" },
+          "entityStatus": { "label": "Entity Status", "format": "text" },
+          "registrationStatus": { "label": "LEI Status", "format": "text" },
+          "jurisdiction": { "label": "Jurisdiction", "format": "text" },
+          "country": { "label": "Country", "format": "text" },
+          "city": { "label": "City", "format": "text" },
+          "lastUpdateDate": { "label": "Last Updated", "format": "text" },
+          "gleifUrl": { "label": "GLEIF Record", "format": "link" }
+        }
+      }
+    }
+  }
+}
